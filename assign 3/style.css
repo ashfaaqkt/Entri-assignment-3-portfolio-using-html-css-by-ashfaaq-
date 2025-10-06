@@ -1,9 +1,6 @@
-/* --------------------------------------------------
-   Ashfaaq KT — Portfolio Styles (style.css)
-   PLAYFUL LITE — Bigger, brighter, less formal
----------------------------------------------------*/
 
-/* Google Fonts (kept) */
+
+/* Google Fonts  */
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@600;700&display=swap');
 
 /* CSS Variables — pastel light theme */
@@ -24,7 +21,7 @@
   --ring: 0 0 0 8px rgba(110,139,255,.18);
 }
 
-/* Global reset & base */
+/*  base */
 *{ box-sizing: border-box; }
 html{ scroll-behavior:smooth; }
 body{
@@ -47,7 +44,7 @@ footer{
   margin-inline: auto;
 }
 
-/* Roomier spacing */
+
 section{ padding: 96px 0; }
 hr{
   border: none;
