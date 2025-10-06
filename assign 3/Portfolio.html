@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ashfaaq KT</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+  <!-- HEADE|NAVIGATION -->
+  <header class="main-header">
+    <h1> Ashfaaq KT </h1>
+    <!-- in page navigation -->
+    <nav>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <hr />
+  </header>
+ 
+  <!-- ABOUT SECTION  -->
+  <section class="about" id="about">
+    <h2 id="about-heading"> About Ashfaaq!</h2>
+
+    <!-- Replace src with your own image: assets/img/profile.jpg -->
+    <figure>
+      <img src="profile.jpg" alt="My profile photo" width="180" height="180" />
+      <figcaption>Ashfaaq KT <br> Developer & Designer</figcaption>
+    </figure>
+
+    <p>
+      I'm a passionate developer interested in web apps, clean code, and building useful
+      tools. I enjoy learning new technologies and turning ideas into reality.
+    </p>
+
+    <!-- A simple skills list -->
+    <h2>Skills</h2>
+    <ul>
+      <li>HTML, CSS, JavaScript</li>
+      <li>Java / Kotlin / Spring Boot</li>
+      <li>SQL & Database Basic Design</li>
+      <li>UI/UX Basics</li>
+    </ul>
+
+    
+      <a href="#top">Back to top</a>
+    
+
+    <hr />
+    
+  </section>
+
+  <!-- PROJECTS SECTION -->
+  <section id="projects" aria-labelledby="projects-heading">
+    <h2 id="projects-heading"> My Projects </h2>
+
+    <!-- Project 1 -->
+    <article>
+      <h3>Project One: Task Tracker</h3>
+      <p>
+        A simple web-based task tracking app that lets users add, edit, and mark tasks
+        as done. Built with plain HTML/JS.
+      </p>
+      
+    </article>
+
+    <!-- Project 2 -->
+    <article>
+      <h3>Project Two: Portfolio Template</h3>
+      <p>
+        A minimal, responsive portfolio template (this page can be a base). Easy to duplicate
+        and customize for quick personal websites.
+      </p>
+      <p>
+        Demo: <a href="projects/project2/" target="_blank" rel="noopener">Open</a>
+        | Source: <a href="https://github.com/your-username/project2" target="_blank" rel="noopener">GitHub</a>
+      </p>
+    </article>
+
+    
+
+  <!-- CONTACT SECTION  -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <h2 id="contact-heading">Contact Me</h2>
+
+   
+    <form action="mailto:you@example.com" method="post" enctype="text/plain">
+      <!-- Name -->
+      <label for="name">Name</label><br />
+      <input type="text" id="name" name="Name" placeholder="Your name" required /><br /><br />
+
+      <!-- Email -->
+      <label for="email">Email</label><br />
+      <input type="email" id="email" name="Email" placeholder="name@example.com" required /><br /><br />
+
+      <!-- Subject -->
+      <label for="subject">Subject</label><br />
+      <input type="text" id="subject" name="Subject" placeholder="How can I help?" required /><br /><br />
+
+      <!-- Message -->
+      <label for="message">Message</label><br />
+      <textarea id="message" name="Message" rows="6" placeholder="Write your message here..." required></textarea><br /><br />
+
+      <!-- submit/reset  -->
+      <button type="submit">Send</button>
+      <button type="reset">Reset</button>
+    </form>
+
+    <p>
+      Prefer email? Reach me at <a href="mailto:you@example.com">ashfaaq@entri.com</a>.
+    </p>
+
+    <p>
+      <a href="#top"> Back to top </a>
+    </p> 
+    <hr />
+  </section>
+
+  <!-- FOOTER  -->
+  <footer>
+    <p>&copy; <span id="year"></span> Ashfaaq KT. All rights reserved.</p>
+
+    <!-- a script to set the current year -->
+    <script>
+      (function(){
+        var y = new Date().getFullYear();
+        var el = document.getElementById('year');
+        if (el) el.textContent = y;
+      })();
+    </script>
+  </footer>
+</body>
+
+</html>
+
